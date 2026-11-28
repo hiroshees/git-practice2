@@ -2,3 +2,7 @@ I am Piglet
 I cannot use magic
 I love eating honey
 
+function helloPiglet() {
+    console.log("Good moring, piglet");
+}
+
