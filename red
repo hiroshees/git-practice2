@@ -1,7 +1,6 @@
-this is red
-this is red
-this is red
-this is red
-this is red
-this is red
-
+this is powerful red
+this is powerful red
+this is powerful red
+this is powerful red
+this is powerful red
+this is powerful red
